@@ -1,8 +1,30 @@
 # Compiled class file
 *.class
 
-# Log file
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
+
+# Java / Spring Boot
+target/
+out/
+build/
+
+# Node (for frontend if exists)
+node_modules/
+dist/
+
+# Docker
+*.pid
+.env
 
 # BlueJ files
 *.ctxt
